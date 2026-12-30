@@ -30,7 +30,7 @@ I'm **Mohamad Walid Lehfi**, a **Software Engineer & Full-Stack Developer** pass
 - 🚀 **Full-Stack Engineering:** Building modern responsive interfaces with **React, TypeScript & Tailwind CSS**, paired with **Node.js, ASP.NET, Firebase & Cloud** backends.
 - 🌍 **Multilingual Products:** Experienced in building seamless **Arabic (RTL), English & Turkish** digital experiences with strong attention to typography and UX.
 - ☁️ **Cloud & Production Focus:** Deploying real-world applications on **Google Cloud Run**, **Firebase Auth & Firestore**, and **Microsoft Azure**.
-- 📫 **Reach out:** [walidlehfi@gmail.com](mailto:walidlehfi@gmail.com) — always open to freelance projects, engineering roles, and meaningful collaborations.
+- 📫 **Reach out:** [walidlehfi@gmail.com](mailto:mohamadwalidlehfi1@gmail.com) — always open to freelance projects, engineering roles, and meaningful collaborations.
 
 ---
 
